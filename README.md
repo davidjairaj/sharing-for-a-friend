@@ -2,7 +2,8 @@
 
 **[Browse the live shelf](https://davidjairaj.github.io/sharing-for-a-friend/)**
 
-A shelf of free things by **David Jairaj**: self-taught, curious, likes to write long
+A shelf of free things by **David Jairaj** (co-founder of
+[Dark Street](https://darkstreet.consulting)): self-taught, curious, likes to write long
 articles, and plays with machines. Books, research notes, executable labs, whatever else
 gets finished. No signup, no tracking, just files.
 
