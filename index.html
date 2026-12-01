@@ -52,8 +52,8 @@ h1 {
 }
 .vig b { display:block; font-weight:700; letter-spacing:.08em; }
 .vig .you b { color:var(--blue-b); }
-.vig .scj { margin-top:16px; }
-.vig .scj b { color:var(--dim-dark); }
+.vig .dj { margin-top:16px; }
+.vig .dj b { color:var(--dim-dark); }
 
 /* a shelf entry: kicker, title, one line, then the cards */
 .entry { padding-top:26px; margin-top:70px; border-top:2px solid var(--ink); }
@@ -167,13 +167,13 @@ footer .dim { color:var(--dim-dark); }
   <header class="hero">
     <div class="kicker reveal d2">free things, no catch</div>
     <h1 class="reveal d2">SHARING FOR A FRIEND</h1>
-    <p class="standfirst reveal d3">Free things by Suraaj Chandra Jha. Books, research
-    notes, whatever else gets finished. Nothing here asks for your email. Take what you
-    want and pass it on.</p>
+    <p class="standfirst reveal d3">Free things by David Jairaj. Books, research notes,
+    executable labs, whatever else gets finished. Nothing here asks for your email. Take
+    what you want and pass it on.</p>
 
-    <div class="vig reveal d4" role="img" aria-label="A sample conversation. You ask: is this really free. SCJ answers: Free. The licence fee is passing it on.">
+    <div class="vig reveal d4" role="img" aria-label="A sample conversation. You ask: is this really free. David answers: Free. The licence fee is passing it on.">
       <div class="you"><b>YOU:</b> is this really free</div>
-      <div class="scj"><b>SCJ:</b> Free. The licence fee is passing it on.</div>
+      <div class="dj"><b>DAVID:</b> Free. The licence fee is passing it on.</div>
     </div>
   </header>
 
@@ -182,7 +182,7 @@ footer .dim { color:var(--dim-dark); }
     <section class="entry e-lkgs reveal d4">
       <div class="ekicker">research note</div>
       <h2>THE LAST KNOWN GOOD STATE</h2>
-      <p class="eby">by Suraaj Chandra Jha</p>
+      <p class="eby">by David Jairaj</p>
       <p class="edesc">A transcript can preserve every sentence and leave the next
       operator stranded. A snapshot can preserve every file and omit the reason those
       files are safe. What does interrupted work actually need in order to resume?</p>
@@ -215,7 +215,7 @@ footer .dim { color:var(--dim-dark); }
     <section class="entry e-notes">
       <div class="ekicker">research notes</div>
       <h2>CODEX SERAPHINIANUS</h2>
-      <p class="eby">by Suraaj Chandra Jha</p>
+      <p class="eby">by David Jairaj</p>
       <p class="edesc">In 1981 Luigi Serafini published a 359 page encyclopedia of a world
       that does not exist, captioned throughout in a script nobody has ever read. Forty five
       years of decoding attempts, and one more announced in June 2026. A cryptanalysis, and
@@ -248,42 +248,44 @@ footer .dim { color:var(--dim-dark); }
 
     <section class="entry e-books reveal d4">
       <div class="ekicker">books</div>
-      <h2>CONVERSATIONS WITH CLAUDE</h2>
-      <p class="eby">by Suraaj Chandra Jha</p>
+      <h2>CONVERSATIONS WITH AN LLM</h2>
+      <p class="eby">by David Jairaj</p>
       <p class="edesc">Three volumes that take you from your first hello to running your own
-      agents. Written for readers who know nothing, in the spirit of the old hacker files:
-      joyful, precise, honest about the machine. Each opens full screen. You press next.
-      That is the whole interface.</p>
+      agents. Written for readers who know nothing: plain-spoken, curious, and honest about
+      the machine. Works whether you open ChatGPT, Claude, Gemini, or an open model on your
+      own desk. Each opens full screen. You press next. That is the whole interface.</p>
 
       <div class="shelf">
-        <a class="vol v1 reveal d4" target="_blank" rel="noopener" href="books/conversations-with-claude/conversations-with-claude-vol1.pdf">
+        <a class="vol v1 reveal d4" target="_blank" rel="noopener" href="books/conversations-with-an-llm/conversations-with-an-llm-vol1.pdf">
           <div class="bar"></div>
           <div class="inner">
             <div class="no">VOLUME ONE</div>
             <h3>THE INFINITE</h3>
-            <p>First contact. What Claude is, how to talk to it, and why the second prompt
-            beats the first. Assumes nothing.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">93 pages</span></div>
+            <p>First contact. What an LLM is, how to talk to it in text or images, why the
+            second prompt beats the first, and how to break flattery. Assumes nothing.</p>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">95 pages</span></div>
           </div>
         </a>
-        <a class="vol v2 reveal d5" target="_blank" rel="noopener" href="books/conversations-with-claude/conversations-with-claude-vol2.pdf">
+        <a class="vol v2 reveal d5" target="_blank" rel="noopener" href="books/conversations-with-an-llm/conversations-with-an-llm-vol2.pdf">
           <div class="bar"></div>
           <div class="inner">
             <div class="no">VOLUME TWO</div>
             <h3>THE CONTEXT WINDOW</h3>
-            <p>The machinery, honestly. Tokens, the window, memory and amnesia, why it
-            makes things up, and prompting as engineering.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">90 pages</span></div>
+            <p>The machinery, honestly. Tokens, the window, prompt caching, memory and
+            amnesia, reasoning effort, local open-weights models, and prompting as
+            engineering.</p>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">94 pages</span></div>
           </div>
         </a>
-        <a class="vol v3 reveal d6" target="_blank" rel="noopener" href="books/conversations-with-claude/conversations-with-claude-vol3.pdf">
+        <a class="vol v3 reveal d6" target="_blank" rel="noopener" href="books/conversations-with-an-llm/conversations-with-an-llm-vol3.pdf">
           <div class="bar"></div>
           <div class="inner">
             <div class="no">VOLUME THREE</div>
             <h3>PLEASE UPGRADE YOUR PLAN</h3>
-            <p>Hands on the tools. Claude Code, agents, MCP, your first API call, and the
-            pun in the title, resolved on the final page.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">89 pages</span></div>
+            <p>Hands on the tools. Workspaces, terminal agents, MCP and skills, your first
+            API call, model routing, handoff recovery, and the pun in the title, resolved on
+            the final page.</p>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">92 pages</span></div>
           </div>
         </a>
       </div>
@@ -291,10 +293,9 @@ footer .dim { color:var(--dim-dark); }
 
     <section class="author">
       <div class="akicker">the author</div>
-      <p>Suraaj Chandra Jha is a hacker in the old, joyful sense of the word: interested
-      in systems, evidence, and the small anomaly that gives the whole game away. The
-      books explain machines without ceremony. The notes begin where an odd system or
-      an unearned claim refuses to go away.</p>
+      <p>David Jairaj is self-taught, curious, likes to write long articles, and plays with
+      machines. The books explain systems without ceremony. The notes begin where an odd
+      artefact or an unearned claim refuses to go away.</p>
     </section>
 
   </main>
@@ -303,8 +304,8 @@ footer .dim { color:var(--dim-dark); }
   anyone. Keep each work whole, keep the name on it
   (<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>).
   The executable laboratory is a separate artefact, published without a software
-  licence; the notes' Creative Commons terms do not apply to its code. Not
-  affiliated with Anthropic. More will appear on this shelf.</p>
+  licence; the notes' Creative Commons terms do not apply to its code. Independent work,
+  not affiliated with any AI provider or publisher. More will appear on this shelf.</p>
 </div>
 
 <footer>

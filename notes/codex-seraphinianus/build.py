@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the CODEX SERAPHINIANUS note: deck.json -> deck.html -> PDF.
 
-Same format as the CONVERSATIONS WITH CLAUDE volumes: 1280x720 landscape pages,
+Same format as the CONVERSATIONS WITH AN LLM volumes: 1280x720 landscape pages,
 one idea per page, press next, /PageMode /FullScreen set so it opens full screen.
 
 Usage: python3 build.py
