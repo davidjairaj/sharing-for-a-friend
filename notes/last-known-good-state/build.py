@@ -52,6 +52,7 @@ html, body {{ background:{PAPER}; }}
 h1 {{ font-family:'Bricolage'; font-weight:700; letter-spacing:-.015em; }}
 .body {{ font:400 23px/1.58 'Lora'; color:inherit; }}
 .body p + p {{ margin-top:.8em; }}
+.body a {{ color:inherit; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1.5px; }}
 .mono {{ font-family:'Plex'; }}
 
 table {{ border-collapse:collapse; width:100%; font:400 17px/1.35 'Plex'; }}
@@ -103,8 +104,20 @@ def headline_size(text, poster=False):
     return 46
 
 
+def linkify(text):
+    text = text.replace(
+        "davidjairaj.github.io/sharing-for-a-friend",
+        '<a href="https://davidjairaj.github.io/sharing-for-a-friend/">davidjairaj.github.io/sharing-for-a-friend</a>',
+    )
+    text = text.replace(
+        "darkstreet.consulting",
+        '<a href="https://darkstreet.consulting">darkstreet.consulting</a>',
+    )
+    return text
+
+
 def render_body(body):
-    return "".join(f"<p>{esc(p)}</p>" for p in body.split("\n\n") if p.strip())
+    return "".join(f"<p>{linkify(esc(p))}</p>" for p in body.split("\n\n") if p.strip())
 
 
 def body_tier(words):
@@ -148,10 +161,17 @@ def idea_page(p, n):
 def statement_page(kicker, headline, body, n, dark=False):
     bg, fg = (NIGHT, PAPER) if dark else (PAPER, INK)
     accent = ACCENT_BRIGHT if dark else ACCENT
+    words = len(body.split())
+    if words > 85:
+        top, width, fs, gap = 132, 780, 20, 26
+    elif words > 65:
+        top, width, fs, gap = 152, 740, 21.5, 30
+    else:
+        top, width, fs, gap = 180, 700, 23, 34
     content = f"""
-    <div style="position:absolute; top:180px; left:96px; width:1040px;">
-      <h1 style="font-size:{headline_size(headline)}px; line-height:1.05; margin-bottom:34px;">{esc(headline)}</h1>
-      <div class="body" style="max-width:700px;">{render_body(body)}</div>
+    <div style="position:absolute; top:{top}px; left:96px; width:1040px;">
+      <h1 style="font-size:{headline_size(headline)}px; line-height:1.05; margin-bottom:{gap}px;">{esc(headline)}</h1>
+      <div class="body" style="max-width:{width}px; font-size:{fs}px;">{render_body(body)}</div>
     </div>"""
     return chrome(kicker, content, n, bg=bg, fg=fg, accent=accent)
 
@@ -307,8 +327,6 @@ def build():
     pages = [cover_page(data)]
     page_number = 2
 
-    pages.append(statement_page("this note is free", "Take it. Give it away.", data["free_page"], page_number))
-    page_number += 1
     pages.append(statement_page("how to read this", "Full screen. Press next.", data["how_to_read"], page_number))
     page_number += 1
     pages.append(statement_page("the boundary", "A bounded claim.", data["disclaimer"], page_number))
@@ -349,7 +367,7 @@ def build():
 
     pages.append(statement_page("the author", "Who wrote this?", data["about"], page_number))
     page_number += 1
-    pages.append(statement_page("one last thing", "Pass it on.", data["share"], page_number, dark=True))
+    pages.append(statement_page("the shelf", "Sharing for a friend.", data["colophon"], page_number, dark=True))
 
     document = (
         "<!doctype html><html lang='en'><head><meta charset='utf-8'>"

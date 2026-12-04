@@ -58,6 +58,7 @@ h1 {
   color:var(--dim); font:400 14px/1.65 'Plex', monospace;
 }
 .byline b { color:var(--ink); }
+.byline a, .author-note a { color:var(--ink); text-decoration-color:var(--green); text-underline-offset:3px; }
 
 .verdict {
   max-width:760px; margin-top:48px; padding:34px 38px 38px;
@@ -168,7 +169,7 @@ p + p { margin-top:18px; }
 .source a { color:var(--body); font-size:15px; text-decoration-color:var(--green); text-underline-offset:3px; }
 .author-note { max-width:65ch; margin:70px 0 0; padding-top:18px; border-top:1px solid var(--rule); }
 .author-note p { margin-top:14px; color:var(--body); font-size:17px; }
-.free { max-width:65ch; padding:34px 0 72px; color:var(--body); font:italic 400 17px/1.65 'Lora', serif; }
+.colophon { max-width:65ch; padding:34px 0 72px; color:var(--body); font:italic 400 17px/1.65 'Lora', serif; }
 
 footer { background:var(--night); color:var(--paper); }
 footer .wrap { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; padding:32px 0; color:#aaa39a; font:400 13px/1.6 'Plex', monospace; }
@@ -208,8 +209,9 @@ footer a { color:var(--paper); text-decoration-color:var(--green); }
     <div class="kicker">research note · 10 august 2026</div>
     <h1>THE LAST KNOWN GOOD STATE</h1>
     <p class="sub">How to resume work without inventing its history.</p>
-    <p class="byline">by <b>David Jairaj</b><br>
-    Free to read here, free to download, free to pass on.</p>
+    <p class="byline">by <b>David Jairaj</b>, co-founder of
+    <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a>,
+    a strategy and technology company.</p>
 
     <div class="verdict">
       <div class="eyebrow">the finding</div>
@@ -412,7 +414,7 @@ footer a { color:var(--paper); text-decoration-color:var(--green); }
       </div>
       <div class="downloads">
         <a class="download" target="_blank" rel="noopener" href="last-known-good-state.pdf">
-          <div class="eyebrow">the full note · 49 pages</div>
+          <div class="eyebrow">the full note · 48 pages</div>
           <h3>Read the PDF</h3>
           <p>Landscape pages, one idea at a time. Opens full screen.</p>
           <span class="cta">READ THE NOTE</span>
@@ -451,21 +453,24 @@ footer a { color:var(--paper); text-decoration-color:var(--green); }
 
     <aside class="author-note">
       <div class="eyebrow">the author</div>
-      <p>David Jairaj is self-taught, curious, likes to write long articles, and plays
-      with machines. This note began because machines keep waking without knowing what
-      they were doing. People and organisations do it too.</p>
+      <p>David Jairaj is co-founder of
+      <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a>,
+      a strategy and technology company. He is self-taught, curious, likes to write long
+      articles, and plays with machines. This note began because machines keep waking without
+      knowing what they were doing. People and organisations do it too.</p>
     </aside>
   </main>
 
-  <p class="free">This note is free. It stays free. Send it to anyone. Keep it whole, keep
-  the name on it (<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>). The software laboratory is a separate
-  artefact, published without a software licence; those Creative Commons terms
-  do not apply to its code.</p>
+  <p class="colophon">Published under
+  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>:
+  keep the work whole and keep the attribution. The software laboratory is a separate
+  artefact, published without a software licence; those Creative Commons terms do not apply
+  to its code.</p>
 </div>
 
 <footer>
   <div class="wrap">
-    <span>no signup, no tracking</span>
+    <span>David Jairaj &middot; <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a></span>
     <span><a href="../../">back to the shelf</a></span>
     <span>CC BY-NC-ND 4.0</span>
   </div>

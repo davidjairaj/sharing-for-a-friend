@@ -7,9 +7,8 @@
   "subtitle": "How to resume work without inventing its history",
   "author": "David Jairaj",
   "map_headline": "Seven recoveries.",
-  "free_page": "This note is free. It always will be. Send it to anyone: mail it, post it, print it and leave it on a train. Just keep it whole and keep my name on it. That is the entire licence fee. The long version is CC BY-NC-ND 4.0.",
   "how_to_read": "Read it full screen. Press next. One idea per page, in order, in about twenty minutes. Or use the shorter semantic version on the web.\n\nThe reference laboratory sits beside the note. Its evaluator executes candidate Python: temporary roots isolate tests, not hostile code. A scored study must keep its frozen evaluator and reference implementation inaccessible to operators until results are locked.",
-  "disclaimer": "This is a recovery design and a bounded synthetic experiment, not a universal standard. The laboratory injects process exits. It does not claim to model power loss, storage durability, distributed consensus or a safety-critical handover.\n\nThe recovery packet is a synthesis from public sources and one clean-room fixture. Domain procedures still govern medicine, aviation, emergency response and other consequential work.",
+  "disclaimer": "This is a recovery design and a bounded synthetic experiment, not a universal standard. The laboratory injects process exits. It does not claim to model power loss, storage durability, distributed consensus or a safety-critical handover.\n\nThe recovery packet is a synthesis from public sources and one clean-room fixture. Domain procedures still govern medicine, aviation, emergency response and other consequential work.\n\nThis note is published under CC BY-NC-ND 4.0: keep the work whole and keep the attribution. The software laboratory is published without a software licence; Creative Commons terms do not apply to its code.",
   "sections": [
     {
       "section": 1,
@@ -329,6 +328,6 @@
       "w3.org/TR/prov-dm"
     ]
   ],
-  "about": "David Jairaj is self-taught, curious, likes to write long articles, and plays with machines.\n\nThis note began because machines keep waking without knowing what they were doing. People and organisations do it too.",
-  "share": "If this note gives you a cleaner way to leave work for the next operator, send it to one person. That is the licence fee.\n\nIt lives at davidjairaj.github.io/sharing-for-a-friend, free, always, with the laboratory and everything else on the shelf."
+  "about": "David Jairaj is co-founder of Dark Street, a strategy and technology company (darkstreet.consulting). He is self-taught, curious, likes to write long articles, and plays with machines.\n\nThis note began because machines keep waking without knowing what they were doing. People and organisations do it too.",
+  "colophon": "This note and its laboratory live on the shelf at davidjairaj.github.io/sharing-for-a-friend, alongside books and other research notes.\n\nMore about Dark Street, a strategy and technology company: darkstreet.consulting."
 }

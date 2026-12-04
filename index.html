@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharing for a friend</title>
-<meta name="description" content="Independent thought, worked through in writing and shared freely. No signup, no tracking. Take what is useful and pass it on.">
+<meta name="description" content="Books, research notes, and executable labs by David Jairaj, co-founder of Dark Street, a strategy and technology company.">
 <meta property="og:title" content="Sharing for a friend">
-<meta property="og:description" content="Independent thought, worked through in writing and shared freely. No signup, no tracking. Take what is useful and pass it on.">
+<meta property="og:description" content="Books, research notes, and executable labs by David Jairaj, co-founder of Dark Street, a strategy and technology company.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='18'%20fill='%2314110C'/%3E%3Ctext%20x='50'%20y='70'%20font-size='58'%20text-anchor='middle'%20fill='%23FAF6EE'%20font-family='monospace'%3ES%3C/text%3E%3C/svg%3E">
 <style>
@@ -44,16 +44,8 @@ h1 {
   letter-spacing:-0.02em; max-width:15ch;
 }
 .standfirst { max-width:54ch; margin-top:24px; color:var(--ink); }
-
-.vig {
-  background:var(--night); color:var(--paper); border-radius:12px;
-  padding:26px 30px; font:400 15.5px/1.65 'Plex', monospace;
-  max-width:430px; margin-top:36px;
-}
-.vig b { display:block; font-weight:700; letter-spacing:.08em; }
-.vig .you b { color:var(--blue-b); }
-.vig .dj { margin-top:16px; }
-.vig .dj b { color:var(--dim-dark); }
+.standfirst a { color:var(--ink); text-decoration:underline; text-decoration-color:var(--blue); text-underline-offset:3px; text-decoration-thickness:1.5px; }
+.standfirst a:hover { color:var(--blue); }
 
 /* a shelf entry: kicker, title, one line, then the cards */
 .entry { padding-top:26px; margin-top:70px; border-top:2px solid var(--ink); }
@@ -141,11 +133,11 @@ h1 {
 .author p { font-size:18px; line-height:1.65; color:var(--body); }
 .author a { color:var(--ink); }
 
-.freeline {
+.colophon {
   padding:26px 0 70px; max-width:62ch;
   font:italic 400 18px/1.65 'Lora', serif; color:var(--body);
 }
-.freeline a { color:var(--ink); }
+.colophon a { color:var(--ink); }
 
 footer { margin-top:auto; background:var(--night); color:var(--paper); }
 footer .wrap {
@@ -153,6 +145,7 @@ footer .wrap {
   gap:18px; flex-wrap:wrap; font:400 13.5px/1.7 'Plex', monospace;
 }
 footer .dim { color:var(--dim-dark); }
+footer a { color:var(--paper); text-decoration:none; border-bottom:1px solid var(--blue-b); }
 
 @media (prefers-reduced-motion: no-preference) {
   .reveal { opacity:0; transform:translateY(14px); animation:up .6s ease forwards; }
@@ -166,16 +159,12 @@ footer .dim { color:var(--dim-dark); }
 
 <div class="wrap">
   <header class="hero">
-    <div class="kicker reveal d2">free things, no catch</div>
+    <div class="kicker reveal d2">books, research notes &amp; labs</div>
     <h1 class="reveal d2">SHARING FOR A FRIEND</h1>
-    <p class="standfirst reveal d3">Free things by David Jairaj. Books, research notes,
-    executable labs, whatever else gets finished. Nothing here asks for your email. Take
-    what you want and pass it on.</p>
-
-    <div class="vig reveal d4" role="img" aria-label="A sample conversation. You ask: is this really free. David answers: Free. The licence fee is passing it on.">
-      <div class="you"><b>YOU:</b> is this really free</div>
-      <div class="dj"><b>DAVID:</b> Free. The licence fee is passing it on.</div>
-    </div>
+    <p class="standfirst reveal d3">Writing by David Jairaj, co-founder of
+    <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a>,
+    a strategy and technology company. Books, research notes, executable labs, and whatever
+    else gets finished.</p>
   </header>
 
   <main>
@@ -207,7 +196,7 @@ footer .dim { color:var(--dim-dark); }
             <div><b>Recovery cut</b><br><span>Known good state beside live edges</span></div>
             <div><b>Proposed packet</b><br><span>8 operational fields</span></div>
             <div><b>Specimen</b><br><span>Dependency-free Python spool</span></div>
-            <div><b>Full note</b><br><span>49 pages, 12 sources</span></div>
+            <div><b>Full note</b><br><span>48 pages, 12 sources</span></div>
           </div>
         </div>
       </div>
@@ -241,7 +230,7 @@ footer .dim { color:var(--dim-dark); }
             <div><b>Verdict</b><br><span>No reproducible decipherment</span></div>
             <div><b>What does decode</b><br><span>The pagination, in base 21</span></div>
             <div><b>Corpus</b><br><span>44,452 tokens, public OCR</span></div>
-            <div><b>Full note</b><br><span>46 pages, 9 sources</span></div>
+            <div><b>Full note</b><br><span>45 pages, 9 sources</span></div>
           </div>
         </div>
       </div>
@@ -264,7 +253,7 @@ footer .dim { color:var(--dim-dark); }
             <h3>THE INFINITE</h3>
             <p>First contact. What an LLM is, how to talk to it in text or images, why the
             second prompt beats the first, and how to break flattery. Assumes nothing.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">95 pages</span></div>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">94 pages</span></div>
           </div>
         </a>
         <a class="vol v2 reveal d5" target="_blank" rel="noopener" href="books/conversations-with-an-llm/conversations-with-an-llm-vol2.pdf">
@@ -275,7 +264,7 @@ footer .dim { color:var(--dim-dark); }
             <p>The machinery, honestly. Tokens, the window, prompt caching, memory and
             amnesia, reasoning effort, local open-weights models, and prompting as
             engineering.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">94 pages</span></div>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">93 pages</span></div>
           </div>
         </a>
         <a class="vol v3 reveal d6" target="_blank" rel="noopener" href="books/conversations-with-an-llm/conversations-with-an-llm-vol3.pdf">
@@ -286,7 +275,7 @@ footer .dim { color:var(--dim-dark); }
             <p>Hands on the tools. Workspaces, terminal agents, MCP and skills, your first
             API call, model routing, handoff recovery, and the pun in the title, resolved on
             the final page.</p>
-            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">92 pages</span></div>
+            <div class="ctarow"><span class="cta">READ THE PDF</span><span class="pages">91 pages</span></div>
           </div>
         </a>
       </div>
@@ -295,25 +284,24 @@ footer .dim { color:var(--dim-dark); }
     <section class="author">
       <div class="akicker">the author</div>
       <p>David Jairaj is co-founder of
-      <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a>.
-      He is self-taught, curious, likes to write long articles, and plays with machines. The
-      books explain systems without ceremony. The notes begin where an odd artefact or an
-      unearned claim refuses to go away.</p>
+      <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a>,
+      a strategy and technology company. He is self-taught, curious, likes to write long
+      articles, and plays with machines. The books explain systems without ceremony. The notes
+      begin where an odd artefact or an unearned claim refuses to go away.</p>
     </section>
 
   </main>
 
-  <p class="freeline">The books and notes here are free. They stay free. Send them to
-  anyone. Keep each work whole, keep the name on it
-  (<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>).
-  The executable laboratory is a separate artefact, published without a software
-  licence; the notes' Creative Commons terms do not apply to its code. Independent work,
-  not affiliated with any AI provider or publisher. More will appear on this shelf.</p>
+  <p class="colophon">Published under
+  <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>:
+  keep each work whole and keep the attribution. The executable laboratory is a separate
+  artefact, published without a software licence; the notes' Creative Commons terms do not
+  apply to its code. Independent work, not affiliated with any AI provider or publisher.</p>
 </div>
 
 <footer>
   <div class="wrap">
-    <span class="dim">no signup, no tracking</span>
+    <span>David Jairaj &middot; <a href="https://darkstreet.consulting" target="_blank" rel="noopener">Dark Street</a></span>
     <span class="dim">CC BY-NC-ND 4.0</span>
   </div>
 </footer>
